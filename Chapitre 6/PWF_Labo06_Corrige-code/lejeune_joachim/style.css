@@ -1,0 +1,53 @@
+/* Labo 6 — feuille de style fournie : vous n'avez pas besoin de la modifier. */
+
+body {
+  margin: 16px;
+}
+
+/* ----- Exercice 1 : les fiches de musiciens ----- */
+#galerie {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.musicien {
+  width: 220px;
+  margin: 8px;
+  border: 1px solid blue;
+  background-color: lemonchiffon;
+}
+
+.musicien h2,
+.musicien h3 {
+  text-align: center;
+}
+
+.musicien h2 {
+  margin-bottom: 0;
+}
+
+.musicien h3 {
+  margin-top: 0;
+  color: gray;
+}
+
+.musicien img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 180px;
+  max-height: 200px;
+}
+
+.musicien p {
+  text-align: center;
+  font-weight: bold;
+  font-style: italic;
+}
+
+/* ----- Exercice 2 : le cadre des paragraphes ----- */
+#cadre {
+  padding: 4px;
+  border: 1px solid blue;
+  background-color: #EFFFEF;
+}
